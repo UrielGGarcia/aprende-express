@@ -25,6 +25,7 @@ Abre <http://localhost:3000> en tu navegador.
 |---|----------|---------|
 | 1 | Arrancar de cero: tu primer servidor | [`cap-01-arrancar-de-cero`](./cap-01-arrancar-de-cero) |
 | 2 | Rutas y métodos: GET, POST y parámetros | [`cap-02-rutas-y-metodos`](./cap-02-rutas-y-metodos) |
+| 3 | Respuestas en JSON: listas, búsquedas y errores 404 | [`cap-03-respuestas-en-json`](./cap-03-respuestas-en-json) |
 
 Los siguientes capítulos se irán agregando aquí.
 
