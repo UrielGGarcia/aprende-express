@@ -17,11 +17,14 @@ npm run dev
 
 Abre <http://localhost:3000> en tu navegador.
 
+¿No usas Git? En la página del repositorio toca el botón verde **Code** y luego **Download ZIP**.
+
 ## Capítulos
 
 | # | Capítulo | Carpeta |
 |---|----------|---------|
 | 1 | Arrancar de cero: tu primer servidor | [`cap-01-arrancar-de-cero`](./cap-01-arrancar-de-cero) |
+| 2 | Rutas y métodos: GET, POST y parámetros | [`cap-02-rutas-y-metodos`](./cap-02-rutas-y-metodos) |
 
 Los siguientes capítulos se irán agregando aquí.
 
