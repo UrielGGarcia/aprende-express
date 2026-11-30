@@ -27,6 +27,7 @@ Abre <http://localhost:3000> en tu navegador.
 | 2 | Rutas y métodos: GET, POST y parámetros | [`cap-02-rutas-y-metodos`](./cap-02-rutas-y-metodos) |
 | 3 | Respuestas en JSON: listas, búsquedas y errores 404 | [`cap-03-respuestas-en-json`](./cap-03-respuestas-en-json) |
 | 4 | Crear, editar y borrar: POST, PUT y DELETE | [`cap-04-crear-editar-y-borrar`](./cap-04-crear-editar-y-borrar) |
+| 5 | Ordenar el proyecto con Router | [`cap-05-ordenar-el-proyecto`](./cap-05-ordenar-el-proyecto) |
 
 Los siguientes capítulos se irán agregando aquí.
 
