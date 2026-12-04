@@ -28,6 +28,7 @@ Abre <http://localhost:3000> en tu navegador.
 | 3 | Respuestas en JSON: listas, búsquedas y errores 404 | [`cap-03-respuestas-en-json`](./cap-03-respuestas-en-json) |
 | 4 | Crear, editar y borrar: POST, PUT y DELETE | [`cap-04-crear-editar-y-borrar`](./cap-04-crear-editar-y-borrar) |
 | 5 | Ordenar el proyecto con Router | [`cap-05-ordenar-el-proyecto`](./cap-05-ordenar-el-proyecto) |
+| 6 | Middlewares: registro de peticiones y ruta no encontrada | [`cap-06-middlewares`](./cap-06-middlewares) |
 
 Los siguientes capítulos se irán agregando aquí.
 
